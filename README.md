@@ -62,6 +62,8 @@ results/             tables and figures for the report
 
 Full tables: [`results/final/README.md`](results/final/README.md). Reproduce with `bash experiments/run_final.sh`.
 
+Interactive explainer of the formulation, the four methods and the results: [Sudoku by continuous optimization](https://claude.ai/artifact/3zMbJe7aHE9MoRiHJspMuL) (the [λ slider](https://claude.ai/artifact/3zMbJe7aHE9MoRiHJspMuL#lambda) shows how the integrality penalty reshapes the landscape).
+
 9×9 Kaggle sample (300 puzzles), one start, at most 3000 iterations per method:
 
 | | Projected gradient | Accelerated PG | Frank–Wolfe | Douglas–Rachford |
